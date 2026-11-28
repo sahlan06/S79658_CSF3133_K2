@@ -1,0 +1,117 @@
+/* Global page and background styling */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Roboto', sans-serif;
+  background-image: url("books.jpg");
+  background-repeat: no-repeat;
+  background-position: right top;
+}
+
+/* Header banner with cover background and white text */
+.site-header {
+  background-image: url("books.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.header-overlay {
+  background-color: rgba(0, 0, 0, 0.45);
+  padding: 48px 20px;
+}
+
+h1 {
+  margin: 0;
+  text-align: center;
+  color: #ffffff;
+  font-family: 'Merriweather', serif;
+}
+
+/* Horizontal navigation bar */
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #333333;
+}
+
+nav li {
+  float: left;
+}
+
+nav li a {
+  display: block;
+  color: #ffffff;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+nav li a:hover {
+  background-color: #111111;
+}
+
+nav li a.active {
+  background-color: #04AA6D;
+  color: #ffffff;
+}
+
+/* Main content and paragraph readability */
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+p {
+  line-height: 1.6;
+}
+
+/* Product table styling */
+#products {
+  border-collapse: collapse;
+  width: 100%;
+  background-color: #ffffff;
+}
+
+#products td,
+#products th {
+  border: 1px solid #dddddd;
+  padding-left: 8px;
+  padding-right: 8px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+
+#products th {
+  background-color: #04AA6D;
+  color: #ffffff;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+#products tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+#products tr:hover {
+  background-color: #dddddd;
+}
+
+#products th.price-col,
+#products td.price-col {
+  text-align: right;
+}
+
+/* Footer styling */
+footer {
+  background-color: #f1f1f1;
+  text-align: center;
+  padding: 16px 20px;
+  margin-top: 24px;
+}
+
+footer p {
+  margin: 0;
+}
