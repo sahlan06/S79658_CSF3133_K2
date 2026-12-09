@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- SIDE NAVIGATION -->
+    <nav class="sidebar">
+        <h2>MY PORTFOLIO</h2>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#slideshow">Gallery</a>
+        <a href="#profile">Profile</a>
+        <a href="#progress">Skills</a>
+        <a href="#contact">Contact</a>
+        <a href="#faq">FAQ</a>
+    </nav>
+
+    <main>
+
+        <!-- 1. TRANSPARENT IMAGE TEXT -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <p>WELCOME TO MY WEBSITE</p>
+                <h1>Hello, I'm <span>Nuqman</span></h1>
+                <h3>Student | Future Web Developer</h3>
+                <a href="#about" class="btn">Explore More</a>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="section">
+            <h2>About Me</h2>
+            <p>
+                Welcome to my personal portfolio website.
+                I am a student who is interested in technology,
+                web design and programming.
+                This website showcases my profile, skills
+                and personal interests.
+            </p>
+        </section>
+
+        <!-- 4. AUTOMATIC SLIDESHOW -->
+        <section id="slideshow" class="section">
+            <h2>My Gallery</h2>
+            <p>Here are some beautiful moments and images.</p>
+
+            <div class="slideshow">
+                <img id="slideImage"
+                     src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200"
+                     alt="Gallery image">
+
+                <div class="slide-buttons">
+                    <button onclick="previousSlide()">❮</button>
+                    <button onclick="nextSlide()">❯</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. PROFILE CARD -->
+        <section id="profile" class="section">
+            <h2>My Profile</h2>
+
+            <div class="profile-card">
+                <img src="student-photo.jpeg" alt="My Profile Photo">
+
+                <h3>Nuqman</h3>
+                <p class="role">Student & Web Developer</p>
+
+                <p>
+                    I am passionate about learning new technologies,
+                    improving my skills and creating creative websites.
+                </p>
+
+                <div class="social-links">
+                    <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+                    <a href="https://www.facebook.com/" target="_blank">Facebook</a>
+                    <a href="https://www.tiktok.com/" target="_blank">TikTok</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. PROGRESS BAR -->
+        <section id="progress" class="section">
+            <h2>My Skills</h2>
+
+            <div class="skill">
+                <p>HTML</p>
+                <div class="progress">
+                    <div class="progress-bar" style="width: 85%">85%</div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <p>CSS</p>
+                <div class="progress">
+                    <div class="progress-bar" style="width: 75%">75%</div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <p>JavaScript</p>
+                <div class="progress">
+                    <div class="progress-bar" style="width: 60%">60%</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. FORM ON IMAGE -->
+        <section id="contact" class="contact-section">
+            <div class="contact-form">
+                <h2>Contact Me</h2>
+                <p>Feel free to send me a message.</p>
+
+                <form id="contactForm">
+                    <input type="text" id="name"
+                           placeholder="Your Name" required>
+
+                    <input type="email" id="email"
+                           placeholder="Your Email" required>
+
+                    <textarea id="message"
+                              placeholder="Your Message"
+                              required></textarea>
+
+                    <button type="submit">Send Message</button>
+                </form>
+
+                <p id="formMessage"></p>
+            </div>
+        </section>
+
+        <!-- 7. COLLAPSIBLE SECTION -->
+        <section id="faq" class="section">
+            <h2>Frequently Asked Questions</h2>
+
+            <div class="faq">
+                <button class="faq-question">
+                    What is my name?
+                    <span>+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>My name is Nuqman.</p>
+                </div>
+            </div>
+
+            <div class="faq">
+                <button class="faq-question">
+                    What are my interests?
+                    <span>+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>
+                        My interests include technology,
+                        programming, sports and learning new skills.
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq">
+                <button class="faq-question">
+                    What is my ambition?
+                    <span>+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>
+                        My ambition is to become a successful
+                        professional in the technology industry.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+            <p>© 2026 My Personal Portfolio | All Rights Reserved</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
