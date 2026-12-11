@@ -1,0 +1,211 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wonderbuuk Contact Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f2f5fa;
+        }
+
+        /* HEADER */
+        #header {
+            background-color: #174d82;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        #header span {
+            color: #b8e8dc;
+        }
+
+        /* MAIN CONTAINER */
+        .container {
+            display: flex;
+            gap: 20px;
+            padding: 30px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        /* CONTACT FORM AND CALCULATOR */
+        .box {
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            width: 350px;
+            box-shadow: 0 3px 10px #ccc;
+        }
+
+        h2 {
+            color: #174d82;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            box-sizing: border-box;
+        }
+
+        button {
+            background-color: #159f9b;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background-color: #117b78;
+        }
+
+        /* OUTPUT */
+        output {
+            display: block;
+            background-color: #e1f5f1;
+            padding: 15px;
+            margin-top: 15px;
+            font-size: 22px;
+            font-weight: bold;
+            color: #174d82;
+        }
+
+        /* FOOTER */
+        #footer {
+            background-color: #174d82;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER DIV -->
+    <div id="header">
+        <h1>Wonderbuuk</h1>
+        <span>Your satisfaction is our priority!</span>
+    </div>
+
+    <div class="container">
+
+        <!-- CONTACT FORM DIV -->
+        <div class="box">
+            <h2>Contact Us</h2>
+
+            <form id="contactForm">
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    required>
+
+                <label for="contactDate">
+                    Preferred Contact Date:
+                </label>
+                <input type="date" id="contactDate"
+                    name="contactDate" required>
+
+                <label for="satisfaction">
+                    Satisfaction Level:
+                </label>
+                <input type="range" id="satisfaction"
+                    name="satisfaction"
+                    min="0" max="10" value="5">
+
+                <p>
+                    Satisfaction:
+                    <output id="rangeValue">5</output>/10
+                </p>
+
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+
+
+        <!-- CALCULATOR DIV -->
+        <div class="box">
+            <h2>Simple Calculator</h2>
+
+            <p>Enter two numbers to calculate their sum.</p>
+
+            <form id="calculator">
+
+                <label for="num1">First Number:</label>
+                <input type="number" id="num1" value="0">
+
+                <label for="num2">Second Number:</label>
+                <input type="number" id="num2" value="0">
+
+                <p>Total:</p>
+
+                <output id="total" for="num1 num2">0</output>
+            </form>
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER DIV -->
+    <div id="footer">
+        <p>Contact Us: support@wonderbuuk.com</p>
+        <p>Phone: 012-3456789</p>
+        <p>&copy; 2026 Wonderbuuk. All Rights Reserved.</p>
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+    <script>
+
+        // LIVE CALCULATOR
+        const num1 = document.getElementById("num1");
+        const num2 = document.getElementById("num2");
+        const total = document.getElementById("total");
+
+        function calculateSum() {
+            const firstNumber = Number(num1.value);
+            const secondNumber = Number(num2.value);
+
+            total.value = firstNumber + secondNumber;
+        }
+
+        num1.addEventListener("input", calculateSum);
+        num2.addEventListener("input", calculateSum);
+
+
+        // SATISFACTION SLIDER
+        const satisfaction =
+            document.getElementById("satisfaction");
+
+        const rangeValue =
+            document.getElementById("rangeValue");
+
+        satisfaction.addEventListener("input", function() {
+            rangeValue.value = satisfaction.value;
+        });
+
+
+        // CONTACT FORM SUBMISSION
+        document.getElementById("contactForm")
+            .addEventListener("submit", function(event) {
+
+                event.preventDefault();
+
+                alert("Thank you! Your contact form has been submitted.");
+
+            });
+
+    </script>
+
+</body>
+</html>
