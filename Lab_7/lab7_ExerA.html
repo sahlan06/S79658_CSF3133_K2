@@ -1,0 +1,197 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EcoKampus Volunteer Day</title>
+
+    <!-- Connect external CSS file -->
+    <link rel="stylesheet" href="lab7_ExerA.css">
+
+    <!-- Connect external JavaScript file -->
+    <script src="lab7_ExerA.js" defer></script>
+</head>
+
+<body>
+
+<!-- ERROR LIST FROM THE ORIGINAL GIVEN CODE:
+
+Error 1 (Original Line 8):
+position: static changed to position: relative.
+
+Error 2 (Original Line 12):
+rgb() changed to rgba() to add transparency.
+
+Error 3 (Original Line 39):
+"slides" changed to "slide" to match the HTML class.
+
+Error 4 (Original Line 45):
+slideIndex changed to slideIndex - 1 because array indexing starts at 0.
+
+Error 5 (Original Line 46):
+setTimeout(showSlides(), 3000) changed to setTimeout(showSlides, 3000).
+
+Error 6 (Original Line 51):
+"Join" changed to "join" to match the button ID.
+
+Error 7 (Original Line 54):
+Progress width changed to a percentage string.
+
+Error 8 (Original Line 58):
+querySelector changed to querySelectorAll and the correct class selector.
+
+Error 9 (Original Line 61):
+Assignment operator changed to independent FAQ toggle logic.
+
+-->
+
+<!-- SIDE NAVIGATION -->
+<nav class="side-nav" aria-label="Main navigation">
+
+    <a href="#home">Home</a>
+
+    <a href="#slideshow">Activities</a>
+
+    <a href="#registration">Registration</a>
+
+    <a href="#faq">FAQ</a>
+
+</nav>
+
+
+<main>
+
+    <!-- BANNER SECTION -->
+    <header class="banner" id="home">
+
+        <img src="banner.jpeg"
+             alt="Students cleaning the beach">
+
+        <div class="banner-text">
+
+            <h1>EcoKampus Volunteer Day</h1>
+
+            <p>Join us to make our environment greener!</p>
+
+        </div>
+
+    </header>
+
+
+    <!-- AUTOMATIC SLIDESHOW SECTION -->
+    <section id="slideshow">
+
+        <h2>Our Volunteer Activities</h2>
+
+        <div class="slideshow">
+
+            <div class="slide">
+
+                <img src="photo1.jpeg"
+                     alt="Beach clean-up">
+
+            </div>
+
+            <div class="slide">
+
+                <img src="photo2.jpeg"
+                     alt="Tree planting">
+
+            </div>
+
+            <div class="slide">
+
+                <img src="photo3.jpeg"
+                     alt="Recycling booth">
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- VOLUNTEER REGISTRATION PROGRESS -->
+    <section id="registration">
+
+        <h2>Volunteer Registration Progress</h2>
+
+        <p id="progress-label">0% registered</p>
+
+        <div class="progress-container"
+             role="progressbar"
+             aria-label="Volunteer registration progress"
+             aria-valuemin="0"
+             aria-valuemax="100"
+             aria-valuenow="0"
+             id="progress-track">
+
+            <div class="progress-bar" id="bar"></div>
+
+        </div>
+
+        <br>
+
+        <button type="button" id="join">
+            Join as Volunteer
+        </button>
+
+        <button type="button" id="reset">
+            Reset
+        </button>
+
+        <p id="message" aria-live="polite"></p>
+
+    </section>
+
+
+    <!-- FAQ COLLAPSIBLE SECTION -->
+    <section id="faq">
+
+        <h2>Frequently Asked Questions</h2>
+
+        <button class="collapsible" type="button"
+                aria-expanded="false">
+            Who can join?
+        </button>
+
+        <div class="content">
+            <p>All UMT students are welcome.</p>
+        </div>
+
+
+        <button class="collapsible" type="button"
+                aria-expanded="false">
+            What should I bring?
+        </button>
+
+        <div class="content">
+            <p>Please bring a water bottle, a hat and comfortable clothing.</p>
+        </div>
+
+
+        <button class="collapsible" type="button"
+                aria-expanded="false">
+            Do I need previous experience?
+        </button>
+
+        <div class="content">
+            <p>No. Everyone is welcome to participate.</p>
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER SECTION -->
+    <footer>
+
+        <p>EcoKampus Volunteer Day - Make a difference together!</p>
+
+    </footer>
+
+</main>
+
+</body>
+</html>
