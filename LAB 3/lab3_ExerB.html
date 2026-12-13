@@ -1,0 +1,246 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>e-Ticket Booking</title>
+</head>
+
+<body>
+
+    <!-- ====================================== -->
+    <!-- PART 1: ERRORS FOUND AND CORRECTIONS -->
+    <!-- ====================================== -->
+
+    <!--
+    ERRORS FOUND IN THE ORIGINAL CODE:
+
+    1. Line 10: Incorrect closing order of h1 and span tags.
+       Fixed by closing span before h1.
+
+    2. Line 11: Used span for the main content section.
+       Changed span to div.
+
+    3. Line 13: Incorrect HTML entity &amp.
+       Corrected to &amp;.
+
+    4. Line 14: Addition used string concatenation.
+       Changed to Number() to perform numerical addition.
+
+    5. Lines 22-23: Datalist ID did not match the input list attribute.
+       Changed both to movieList.
+
+    6. Line 31: Range slider had incorrect minimum and maximum values.
+       Changed min to 1 and max to 5.
+
+    7. Line 33: Output calculation was not correctly implemented.
+       Added a ticket count output and a separate price output.
+
+    8. Line 37: Incorrect copyright entity.
+       Changed &Copy; to &copy;.
+
+    9. Line 41: Incorrect closing HTML tag and extra text.
+       Corrected the closing body and html tags.
+
+    10. Added proper labels and matching IDs for form inputs.
+    -->
+
+
+    <!-- HEADER SECTION -->
+    <div id="header">
+
+        <h1>e-Ticket
+            <span>Your Campus Cinema</span>
+        </h1>
+
+    </div>
+
+
+    <!-- MAIN CONTENT SECTION -->
+    <div id="content">
+
+        <h2>Book Your Ticket</h2>
+
+        <p>Promotional tickets: RM10 for students &amp; staff!</p>
+
+
+        <!-- BOOKING FORM SECTION -->
+        <form action="booking.php"
+        oninput="
+        this.elements.ticketCount.value =
+        Number(this.elements.adult.value) +
+        Number(this.elements.child.value);
+
+        this.elements.totalPrice.value =
+        (Number(this.elements.adult.value) * 12 +
+        Number(this.elements.child.value) * 8).toFixed(2);
+        ">
+
+            <!-- CUSTOMER INFORMATION -->
+            <fieldset>
+
+                <legend>Customer Information</legend>
+
+                <label for="name">Name:</label>
+                <input type="text" id="name"
+                name="name"
+                placeholder="Enter your name"
+                required>
+                <br><br>
+
+                <label for="email">E-mail:</label>
+                <input type="email" id="email"
+                name="email"
+                placeholder="example@gmail.com"
+                required>
+                <br><br>
+
+                <!-- NEW: PHONE NUMBER INPUT -->
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone"
+                name="phone"
+                placeholder="0123456789"
+                required>
+                <br><br>
+
+                <label for="showDate">Show Date:</label>
+                <input type="date" id="showDate"
+                name="showDate">
+                <br><br>
+
+                <!-- NEW: SHOW TIME INPUT -->
+                <label for="showTime">Show Time:</label>
+                <input type="time" id="showTime"
+                name="showTime">
+
+            </fieldset>
+
+            <br>
+
+
+            <!-- MOVIE SELECTION SECTION -->
+            <fieldset>
+
+                <legend>Movie Selection</legend>
+
+                <label for="movie">Movie:</label>
+
+                <input type="text" id="movie"
+                name="movie" list="movieList"
+                placeholder="Choose a movie">
+
+                <datalist id="movieList">
+                    <option value="Space Rangers">
+                    <option value="Kampung Komedy">
+                    <option value="The Adventure">
+                    <option value="Super Hero">
+                </datalist>
+
+            </fieldset>
+
+            <br>
+
+
+            <!-- TICKET QUANTITY SECTION -->
+            <fieldset>
+
+                <legend>Ticket Details</legend>
+
+                <label for="adult">Adult Tickets:</label>
+                <input type="number" id="adult"
+                name="adult" value="0" min="0">
+                <br><br>
+
+                <label for="child">Child Tickets:</label>
+                <input type="number" id="child"
+                name="child" value="0" min="0">
+                <br><br>
+
+                <label for="rating">Rate Our Service:</label>
+                <input type="range" id="rating"
+                name="rating" min="1" max="5" step="1">
+                <br><br>
+
+
+                <!-- FIRST OUTPUT: TOTAL NUMBER OF TICKETS -->
+                <label>Total Tickets:</label>
+
+                <output name="ticketCount"
+                for="adult child">0</output>
+
+                <br><br>
+
+
+                <!-- SECOND OUTPUT: TOTAL PRICE -->
+                <label>Total Price (RM):</label>
+
+                <output name="totalPrice"
+                for="adult child">0.00</output>
+
+            </fieldset>
+
+            <br>
+
+            <!-- SUBMIT BUTTON -->
+            <input type="submit" value="Book Now">
+
+        </form>
+
+    </div>
+
+
+    <!-- ====================================== -->
+    <!-- PART 2: NEW NOW SHOWING SECTION -->
+    <!-- ====================================== -->
+
+    <div id="nowShowing">
+
+        <h2>Now Showing</h2>
+
+        <ul>
+
+            <li>
+                <strong>Space Rangers</strong>
+                - <em>PG</em>
+                - <a href="https://www.youtube.com/results?search_query=Space+Rangers+movie+trailer">
+                    Watch Trailer
+                  </a>
+            </li>
+
+            <li>
+                <strong>Kampung Komedy</strong>
+                - <em>U</em>
+                - <a href="https://www.youtube.com/results?search_query=Kampung+Komedy+trailer">
+                    Watch Trailer
+                  </a>
+            </li>
+
+            <li>
+                <strong>The Adventure</strong>
+                - <em>PG-13</em>
+                - <a href="https://www.youtube.com/results?search_query=Adventure+movie+trailer">
+                    Watch Trailer
+                  </a>
+            </li>
+
+        </ul>
+
+    </div>
+
+
+    <!-- FOOTER SECTION -->
+    <div id="footer">
+
+        <p>&copy; 2026 CineKampus. All rights reserved.</p>
+
+        <!-- NEW: HTML ENTITIES -->
+        <p>
+            e-Ticket&reg; &ndash; Campus Cinema
+            &lt; RM10 every Tuesday
+        </p>
+
+    </div>
+
+
+</body>
+</html>

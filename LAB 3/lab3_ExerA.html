@@ -1,0 +1,232 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusBake Online Order</title>
+</head>
+
+<body>
+
+    <!-- 1. HEADER SECTION -->
+    <div id="header">
+        <h1>CampusBake&reg; 
+            <span> - Freshly Baked, Made with Love!</span>
+        </h1>
+        <p>Welcome to our campus bakery!</p>
+    </div>
+
+    <!-- 2. NAVIGATION SECTION -->
+    <div id="nav">
+        <a href="#header">Home</a> |
+        <a href="#content">Order Now</a> |
+        <a href="#sidebar">Price List</a> |
+        <a href="#footer">Contact</a>
+    </div>
+
+    <!-- 3. MAIN CONTENT SECTION -->
+    <div id="content">
+
+        <h2>About CampusBake</h2>
+
+        <p>
+            Welcome to <strong>CampusBake</strong>, your favourite
+            campus bakery! We provide <em>fresh and delicious</em>
+            cupcakes and cake slices every day.
+            Our cakes are made with
+            <span>high-quality ingredients</span>.
+            Visit our <a href="#sidebar">price list</a> and order
+            your favourite treats today!
+        </p>
+
+        <h2>Why Choose Us?</h2>
+
+        <ul>
+            <li>Freshly baked products every day.</li>
+            <li>Affordable prices for students.</li>
+            <li>Different flavours and icing colours.</li>
+            <li>Easy online pre-order system.</li>
+        </ul>
+
+        <!-- 4. ORDER FORM SECTION -->
+        <div id="orderForm">
+
+            <h2>Online Order Form</h2>
+
+            <form oninput="this.elements.total.value = (Number(this.elements.cupcakes.value) * 3 + Number(this.elements.slices.value) * 5).toFixed(2)">
+
+                <!-- Customer Information -->
+                <fieldset>
+                    <legend>Customer Information</legend>
+
+                    <label for="customerName">Customer Name:</label>
+                    <input type="text" id="customerName"
+                        name="customerName"
+                        placeholder="Enter your name"
+                        required autofocus>
+                    <br><br>
+
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone"
+                        name="phone"
+                        placeholder="0123456789"
+                        required>
+                    <br><br>
+
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email"
+                        name="email"
+                        placeholder="example@gmail.com"
+                        required>
+                    <br><br>
+
+                    <label for="pickupDate">Pick-up Date:</label>
+                    <input type="date" id="pickupDate"
+                        name="pickupDate">
+                    <br><br>
+
+                    <label for="pickupTime">Pick-up Time:</label>
+                    <input type="time" id="pickupTime"
+                        name="pickupTime">
+                </fieldset>
+
+                <br>
+
+                <!-- Cake Preferences -->
+                <fieldset>
+                    <legend>Cake Preferences</legend>
+
+                    <label for="flavour">Choose Flavour:</label>
+
+                    <input list="flavours" id="flavour"
+                        name="flavour"
+                        placeholder="Choose a flavour">
+
+                    <datalist id="flavours">
+                        <option value="Chocolate">
+                        <option value="Vanilla">
+                        <option value="Strawberry">
+                        <option value="Red Velvet">
+                        <option value="Blueberry">
+                    </datalist>
+
+                    <br><br>
+
+                    <label for="icing">Icing Colour:</label>
+                    <input type="color" id="icing"
+                        name="icing" value="#ff69b4">
+
+                    <br><br>
+
+                    <label for="sweetness">Sweetness Level:</label>
+                    <input type="range" id="sweetness"
+                        name="sweetness"
+                        min="1" max="5" step="1" value="3">
+
+                    <br>
+                    <small>1 = Less Sweet, 5 = Very Sweet</small>
+                </fieldset>
+
+                <br>
+
+                <!-- 5. PRICE CALCULATOR SECTION -->
+                <fieldset>
+                    <legend>Calculate Your Order</legend>
+
+                    <p>Cupcakes (RM 3.00 each)</p>
+
+                    <label for="cupcakes">Number of Cupcakes:</label>
+                    <input type="number" id="cupcakes"
+                        name="cupcakes"
+                        min="0" value="0">
+
+                    <br><br>
+
+                    <p>Cake Slices (RM 5.00 each)</p>
+
+                    <label for="slices">Number of Cake Slices:</label>
+                    <input type="number" id="slices"
+                        name="slices"
+                        min="0" value="0">
+
+                    <br><br>
+
+                    <strong>Total Price: RM
+                        <output name="total"
+                            for="cupcakes slices">0.00</output>
+                    </strong>
+
+                </fieldset>
+
+                <br>
+
+                <!-- Submit Button -->
+                <button type="submit">Submit Order</button>
+                <button type="reset">Reset Form</button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <!-- 6. SIDEBAR SECTION -->
+    <div id="sidebar">
+
+        <h2>Price List</h2>
+
+        <ul>
+            <li>Chocolate Cupcake - RM 3.00</li>
+            <li>Vanilla Cupcake - RM 3.00</li>
+            <li>Strawberry Cupcake - RM 3.00</li>
+            <li>Red Velvet Cupcake - RM 3.00</li>
+            <li>Chocolate Cake Slice - RM 5.00</li>
+            <li>Vanilla Cake Slice - RM 5.00</li>
+        </ul>
+
+        <p>Special Offer:</p>
+        <p>Orders &gt; 10 pieces get a free drink!</p>
+
+    </div>
+
+    <!-- 7. FOOTER SECTION -->
+    <div id="footer">
+
+        <h2>Contact Us</h2>
+
+        <p>
+            CampusBake&reg; Bakery<br>
+            Email: campusbake@gmail.com<br>
+            Location: Campus Cafeteria
+        </p>
+
+        <p>
+            Thank you for choosing CampusBake!
+        </p>
+
+        <p>
+            &copy; 2026 CampusBake&nbsp;&nbsp;
+            All Rights Reserved.
+        </p>
+
+    </div>
+
+    <!-- 8. TESTING OBSERVATIONS -->
+    <!--
+    Testing Observations:
+
+    1. When clicking Submit with all required fields empty,
+       the browser prevents submission and displays a validation
+       message asking the user to fill in the required fields.
+
+    2. When entering "myemail" in the email field and clicking
+       Submit, the browser prevents submission because the email
+       address is not in a valid email format.
+
+    3. The total price updates automatically when the number
+       of cupcakes or cake slices changes.
+    -->
+
+</body>
+</html>
