@@ -1,0 +1,198 @@
+
+/* General Page Styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #eef3f6;
+    color: #222;
+}
+
+/* Header Styling */
+header {
+    max-width: 1000px;
+    margin: 0 auto 20px;
+    padding: 20px;
+    color: white;
+    background-color: #205574;
+    border-radius: 8px;
+}
+
+header h1 {
+    margin-top: 0;
+}
+
+/* Main Content */
+main {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.panel {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid #d8e0e5;
+    border-radius: 8px;
+}
+
+h2 {
+    color: #205574;
+}
+
+/* Input Styling */
+input {
+    padding: 10px;
+    margin: 8px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+
+/* Button Styling */
+button {
+    padding: 10px 18px;
+    margin: 5px;
+    background-color: #287ca5;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #185675;
+}
+
+/* Player and Computer Images */
+.choices-display {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin: 25px 0;
+}
+
+.choice-card {
+    background-color: #f0f4f6;
+    padding: 15px;
+    text-align: center;
+    border-radius: 8px;
+    min-width: 150px;
+}
+
+.choice-card img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+}
+
+.choice-card h3 {
+    margin-top: 5px;
+}
+
+.versus {
+    color: #555;
+}
+
+/* Result Colours */
+#result {
+    text-align: center;
+}
+
+.win {
+    color: green !important;
+}
+
+.lose {
+    color: red !important;
+}
+
+.draw {
+    color: grey !important;
+}
+
+/* Scoreboard */
+.scoreboard {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    background-color: #f3f6f8;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+.scoreboard p {
+    font-weight: bold;
+}
+
+/* History Table */
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #205574;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f1f5f7;
+}
+
+/* Summary */
+#summary {
+    font-weight: bold;
+    color: #205574;
+    margin-top: 15px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    color: #666;
+    margin-top: 20px;
+    font-size: 13px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .choices-display {
+        gap: 10px;
+    }
+
+    .choice-card {
+        min-width: 0;
+        width: 42%;
+    }
+
+    .choice-card img {
+        width: 90px;
+        height: 90px;
+    }
+
+    .scoreboard {
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+}

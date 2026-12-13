@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Quiz Application</title>
+
+    <!-- Link CSS file -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Link JavaScript file -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>JavaScript Quiz Application</h1>
+        <p>Test Your Knowledge and Challenge Yourself!</p>
+    </header>
+
+    <!-- Main Quiz Section -->
+    <main class="quiz-container">
+
+        <!-- Welcome Screen -->
+        <section id="welcome-screen">
+            <h2>Welcome to the Quiz!</h2>
+            <p>Answer 10 multiple-choice questions.</p>
+            <p>You have 15 seconds to answer each question.</p>
+
+            <button id="start-btn">Start Quiz</button>
+        </section>
+
+        <!-- Question Section -->
+        <section id="quiz-screen" hidden>
+
+            <div class="quiz-info">
+                <p id="question-count">Question 1 of 10</p>
+                <p>Time Left: <span id="time-left">15</span> seconds</p>
+            </div>
+
+            <!-- Progress Bar -->
+            <div class="progress-track">
+                <div id="progress-bar"></div>
+            </div>
+
+            <h2 id="question-text"></h2>
+
+            <!-- Answer Options -->
+            <div id="answer-options"></div>
+
+            <!-- Feedback Section -->
+            <p id="feedback"></p>
+
+            <!-- Buttons -->
+            <button id="submit-btn" disabled>Submit Answer</button>
+            <button id="next-btn" hidden>Next Question</button>
+
+        </section>
+
+        <!-- Result Section -->
+        <section id="result-screen" hidden>
+            <h2>Quiz Completed!</h2>
+
+            <p>Your Final Score:</p>
+
+            <h1 id="final-score">0 / 10</h1>
+
+            <p id="result-message"></p>
+
+            <button id="restart-btn">Try Again</button>
+        </section>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer>
+        <p id="footer-score">
+            Your score will appear here after completing the quiz.
+        </p>
+
+        <p>&copy; 2026 JavaScript Quiz Application</p>
+    </footer>
+
+</body>
+</html>

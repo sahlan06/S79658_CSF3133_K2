@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus RPS Challenge</title>
+
+    <!-- Link CSS file -->
+    <link rel="stylesheet" href="rps_style.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>Campus RPS Challenge</h1>
+        <p>Enter your name and challenge the computer!</p>
+    </header>
+
+    <main>
+
+        <!-- Player Section -->
+        <section class="panel">
+            <h2>Player Information</h2>
+
+            <label for="playerName">Your Name:</label>
+
+            <input type="text"
+                   id="playerName"
+                   placeholder="Enter your name">
+
+            <button onclick="startGame()">Start Game</button>
+
+            <p id="welcome"></p>
+
+            <p id="startTime">Game start time: Not started</p>
+        </section>
+
+        <!-- Game Section -->
+        <section class="panel">
+
+            <h2>Make Your Choice</h2>
+
+            <button onclick="playRound('rock')">Rock</button>
+
+            <button onclick="playRound('paper')">Paper</button>
+
+            <button onclick="playRound('scissors')">Scissors</button>
+
+            <!-- Player and Computer Images -->
+            <div class="choices-display">
+
+                <div class="choice-card">
+                    <h3>You</h3>
+
+                    <img id="playerImage"
+                         src="rps_rock.jpeg"
+                         alt="Your choice">
+
+                    <p id="playerChoice">Waiting for choice</p>
+                </div>
+
+                <strong class="versus">VS</strong>
+
+                <div class="choice-card">
+                    <h3>Computer</h3>
+
+                    <img id="computerImage"
+                         src="rps_rock.jpeg"
+                         alt="Computer choice">
+
+                    <p id="computerChoice">Waiting for choice</p>
+                </div>
+
+            </div>
+
+            <!-- Result Section -->
+            <h2 id="result">Make your first move!</h2>
+
+            <!-- Scoreboard -->
+            <div class="scoreboard">
+
+                <p>Wins: <span id="wins">0</span></p>
+
+                <p>Losses: <span id="losses">0</span></p>
+
+                <p>Draws: <span id="draws">0</span></p>
+
+            </div>
+
+        </section>
+
+        <!-- History Section -->
+        <section class="panel">
+
+            <h2>Game History</h2>
+
+            <div class="table-wrapper">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Round</th>
+                            <th>You</th>
+                            <th>Computer</th>
+                            <th>Result</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="history"></tbody>
+                </table>
+
+            </div>
+
+            <!-- Summary and Reset Buttons -->
+            <button onclick="showSummary()">Show Summary</button>
+
+            <button onclick="resetGame()">Reset</button>
+
+            <p id="summary"></p>
+
+        </section>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; 2026 Computer Science Club</p>
+    </footer>
+
+    <!-- Link JavaScript File -->
+    <script src="rps_game.js"></script>
+
+</body>
+</html>
