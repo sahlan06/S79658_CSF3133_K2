@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FutureTech Solutions | IT Consulting &amp; Digital Strategy</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+    crossorigin="anonymous"
+  />
+  <!-- Bootstrap Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+  />
+  <!-- Custom FutureTech Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNavbar" data-bs-offset="80" tabindex="0">
+
+  <!-- Navigation Bar -->
+  <nav id="mainNavbar" class="navbar navbar-expand-lg navbar-dark bg-ft-dark fixed-top shadow-sm">
+    <div class="container">
+      <!-- Custom Brand Logo + Name -->
+      <a class="navbar-brand d-flex align-items-center fw-bold" href="#home">
+        <svg class="ft-logo me-2" width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="#0ea5e9" />
+          <path d="M9 22V10H22V13.5H12.8V15.2H20V18.5H12.8V22H9Z" fill="#ffffff" />
+          <circle cx="22.5" cy="21.5" r="2.5" fill="#38bdf8" />
+        </svg>
+        <span>FutureTech <span class="text-ft-accent">Solutions</span></span>
+      </a>
+
+      <!-- Mobile Hamburger Toggle -->
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarContent"
+        aria-controls="navbarContent"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Navigation Links -->
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-2">
+          <li class="nav-item">
+            <a class="nav-link active" href="#home">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#about">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#services">Services</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link btn btn-ft-primary text-white px-3 ms-lg-2" href="#contact">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HOME SECTION -->
+  <header id="home" class="hero-section d-flex align-items-center text-white">
+    <div class="container py-5">
+      <div class="row align-items-center gy-4">
+        <div class="col-lg-7">
+          <span class="badge rounded-pill bg-ft-badge mb-3 px-3 py-2">
+            Next-Gen IT Consulting Startup
+          </span>
+          <h1 class="display-4 fw-bold mb-3">
+            Smart Technology Solutions Built for <span class="text-ft-accent">Modern Growth</span>
+          </h1>
+          <p class="lead text-light-emphasis mb-4">
+            FutureTech Solutions helps ambitious businesses modernize cloud infrastructure,
+            strengthen cybersecurity, and streamline operations with practical IT consulting.
+          </p>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="#services" class="btn btn-ft-primary btn-lg px-4">Explore Services</a>
+            <a href="#contact" class="btn btn-outline-light btn-lg px-4">Request a Consultation</a>
+          </div>
+        </div>
+
+        <!-- Company Highlights Card -->
+        <div class="col-lg-5">
+          <div class="card highlight-card border-0 shadow-lg text-white p-4">
+            <h2 class="h5 fw-bold mb-3">Why Businesses Choose FutureTech</h2>
+            <ul class="list-unstyled mb-0 vstack gap-3">
+              <li class="d-flex align-items-start gap-3">
+                <i class="bi bi-cloud-check-fill fs-4 text-ft-accent"></i>
+                <div>
+                  <div class="fw-semibold">Resilient Cloud Architecture</div>
+                  <small class="text-light-emphasis">Scalable deployments with 99.9% target uptime.</small>
+                </div>
+              </li>
+              <li class="d-flex align-items-start gap-3">
+                <i class="bi bi-shield-lock-fill fs-4 text-ft-accent"></i>
+                <div>
+                  <div class="fw-semibold">Proactive Security Audits</div>
+                  <small class="text-light-emphasis">Risk assessments, zero-trust readiness, and compliance.</small>
+                </div>
+              </li>
+              <li class="d-flex align-items-start gap-3">
+                <i class="bi bi-cpu-fill fs-4 text-ft-accent"></i>
+                <div>
+                  <div class="fw-semibold">Tailored Digital Roadmaps</div>
+                  <small class="text-light-emphasis">Clear milestones aligned with budget and ROI.</small>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ABOUT SECTION -->
+    <section id="about" class="py-5 bg-white">
+      <div class="container py-4">
+        <div class="row align-items-center gy-4">
+          <div class="col-lg-6">
+            <span class="text-uppercase fw-bold small text-ft-primary">About FutureTech Solutions</span>
+            <h2 class="display-6 fw-bold mt-1 mb-3">Bridging Strategy, Reliability, and Innovation</h2>
+            <p class="text-muted">
+              Founded as an agile IT consulting startup, FutureTech Solutions partners with growing
+              organizations that need enterprise-grade technical guidance without bloated overhead.
+              We translate complex systems into dependable everyday workflows.
+            </p>
+            <div class="p-4 rounded-3 bg-light border-start border-4 border-ft-primary my-4">
+              <h3 class="h6 fw-bold text-ft-dark mb-1">Our Mission</h3>
+              <p class="mb-0 text-secondary">
+                To empower organizations with secure, adaptable, and cost-effective technology
+                solutions that drive sustainable growth and operational confidence.
+              </p>
+            </div>
+          </div>
+
+          <!-- Key Metrics -->
+          <div class="col-lg-6">
+            <div class="row g-3 text-center">
+              <div class="col-6">
+                <div class="p-4 rounded-3 bg-light h-100 border">
+                  <div class="display-6 fw-bold text-ft-primary">45+</div>
+                  <div class="small text-muted mt-1">Client Migrations &amp; Audits</div>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="p-4 rounded-3 bg-light h-100 border">
+                  <div class="display-6 fw-bold text-ft-primary">&lt; 2h</div>
+                  <div class="small text-muted mt-1">Critical Response SLA</div>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="p-4 rounded-3 bg-light h-100 border">
+                  <div class="display-6 fw-bold text-ft-primary">98%</div>
+                  <div class="small text-muted mt-1">Client Retention Rate</div>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="p-4 rounded-3 bg-light h-100 border">
+                  <div class="display-6 fw-bold text-ft-primary">24/7</div>
+                  <div class="small text-muted mt-1">Advisory &amp; Monitoring</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="py-5 bg-light">
+      <div class="container py-4">
+        <div class="text-center max-w-2xl mx-auto mb-5">
+          <span class="text-uppercase fw-bold small text-ft-primary">Our Services</span>
+          <h2 class="display-6 fw-bold mt-1">Comprehensive IT Consulting Offerings</h2>
+          <p class="text-muted mb-0">
+            Select a service to preview details or jump straight to an inquiry.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <!-- Service 1 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card service-card h-100 border-0 shadow-sm p-3">
+              <div class="card-body d-flex flex-column">
+                <div class="icon-box mb-3">
+                  <i class="bi bi-clouds fs-4"></i>
+                </div>
+                <h3 class="h5 fw-bold">Cloud &amp; Infrastructure</h3>
+                <p class="text-muted small flex-grow-1">
+                  Seamless cloud migration, hybrid networking, automated backups, and cost optimization
+                  for distributed teams.
+                </p>
+                <button
+                  type="button"
+                  class="btn btn-sm btn-outline-ft-primary mt-2 align-self-start service-select-btn"
+                  data-service="Cloud & Infrastructure"
+                >
+                  Inquire About Cloud
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service 2 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card service-card h-100 border-0 shadow-sm p-3">
+              <div class="card-body d-flex flex-column">
+                <div class="icon-box mb-3">
+                  <i class="bi bi-shield-check fs-4"></i>
+                </div>
+                <h3 class="h5 fw-bold">Cybersecurity &amp; Compliance</h3>
+                <p class="text-muted small flex-grow-1">
+                  Vulnerability assessments, identity and access management, incident response playbooks,
+                  and regulatory readiness.
+                </p>
+                <button
+                  type="button"
+                  class="btn btn-sm btn-outline-ft-primary mt-2 align-self-start service-select-btn"
+                  data-service="Cybersecurity & Compliance"
+                >
+                  Inquire About Security
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service 3 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card service-card h-100 border-0 shadow-sm p-3">
+              <div class="card-body d-flex flex-column">
+                <div class="icon-box mb-3">
+                  <i class="bi bi-gear-wide-connected fs-4"></i>
+                </div>
+                <h3 class="h5 fw-bold">IT Strategy &amp; Automation</h3>
+                <p class="text-muted small flex-grow-1">
+                  Workflow automation, software vendor evaluation, system integration, and multi-year
+                  technology budgeting.
+                </p>
+                <button
+                  type="button"
+                  class="btn btn-sm btn-outline-ft-primary mt-2 align-self-start service-select-btn"
+                  data-service="IT Strategy & Automation"
+                >
+                  Inquire About Strategy
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="py-5 bg-white">
+      <div class="container py-4">
+        <div class="row gy-4">
+          <div class="col-lg-5">
+            <span class="text-uppercase fw-bold small text-ft-primary">Contact Us</span>
+            <h2 class="display-6 fw-bold mt-1 mb-3">Start a Conversation</h2>
+            <p class="text-muted">
+              Have a project in mind or need advice on your current IT setup? Fill out the form and
+              our consulting team will get back to you within one business day.
+            </p>
+            <ul class="list-unstyled vstack gap-2 text-secondary small mt-4">
+              <li><i class="bi bi-envelope-fill text-ft-primary me-2"></i> hello@futuretechsolutions.example</li>
+              <li><i class="bi bi-telephone-fill text-ft-primary me-2"></i> +1 (555) 019-2834</li>
+              <li><i class="bi bi-geo-alt-fill text-ft-primary me-2"></i> 450 Innovation Way, Suite 300</li>
+            </ul>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="card border-0 shadow-sm bg-light p-4">
+              <!-- Live feedback alert container -->
+              <div id="formAlert" class="d-none" role="alert"></div>
+
+              <form id="contactForm" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="fullName" class="form-label fw-semibold">Full Name *</label>
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="fullName"
+                      name="fullName"
+                      placeholder="Alex Rivera"
+                      required
+                    />
+                    <div class="invalid-feedback">Please enter your name.</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="emailAddress" class="form-label fw-semibold">Work Email *</label>
+                    <input
+                      type="email"
+                      class="form-control"
+                      id="emailAddress"
+                      name="emailAddress"
+                      placeholder="alex@company.com"
+                      required
+                    />
+                    <div class="invalid-feedback">Please enter a valid email address.</div>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="serviceTopic" class="form-label fw-semibold">Service Needed</label>
+                    <select class="form-select" id="serviceTopic" name="serviceTopic">
+                      <option value="Cloud & Infrastructure">Cloud &amp; Infrastructure</option>
+                      <option value="Cybersecurity & Compliance">Cybersecurity &amp; Compliance</option>
+                      <option value="IT Strategy & Automation">IT Strategy &amp; Automation</option>
+                      <option value="General IT Consultation">General IT Consultation</option>
+                    </select>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="inquiryMessage" class="form-label fw-semibold">Project Details *</label>
+                    <textarea
+                      class="form-control"
+                      id="inquiryMessage"
+                      name="inquiryMessage"
+                      rows="4"
+                      placeholder="Tell us about your goals, timeline, or current challenges..."
+                      required
+                    ></textarea>
+                    <div class="invalid-feedback">Please share a brief message about your inquiry.</div>
+                  </div>
+
+                  <div class="col-12">
+                    <button type="submit" class="btn btn-ft-primary px-4 py-2">
+                      Send Inquiry
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-ft-dark text-light py-4">
+    <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+      <small>&copy; <span id="currentYear">2026</span> FutureTech Solutions. All rights reserved.</small>
+      <div class="d-flex gap-3 small">
+        <a href="#home" class="text-light text-decoration-none">Home</a>
+        <a href="#about" class="text-light text-decoration-none">About</a>
+        <a href="#services" class="text-light text-decoration-none">Services</a>
+        <a href="#contact" class="text-light text-decoration-none">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS Bundle (includes Popper) -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"
+  ></script>
+  <!-- Custom FutureTech Script -->
+  <script src="js/main.js"></script>
+</body>
+</html>

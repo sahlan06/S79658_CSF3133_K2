@@ -1,0 +1,106 @@
+/* ==========================================================================
+   FutureTech Solutions - Custom Theme Styles
+   ========================================================================== */
+
+:root {
+  --ft-dark: #0f172a;
+  --ft-dark-secondary: #1e293b;
+  --ft-primary: #0284c7;
+  --ft-primary-hover: #0369a1;
+  --ft-accent: #38bdf8;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  padding-top: 68px; /* Offset for fixed navbar */
+  color: #1e293b;
+}
+
+/* Brand Color Utilities */
+.bg-ft-dark {
+  background-color: var(--ft-dark) !important;
+}
+
+.text-ft-dark {
+  color: var(--ft-dark) !important;
+}
+
+.text-ft-primary {
+  color: var(--ft-primary) !important;
+}
+
+.text-ft-accent {
+  color: var(--ft-accent) !important;
+}
+
+.border-ft-primary {
+  border-color: var(--ft-primary) !important;
+}
+
+.bg-ft-badge {
+  background-color: rgba(56, 189, 248, 0.16);
+  color: var(--ft-accent);
+  border: 1px solid rgba(56, 189, 248, 0.35);
+}
+
+/* Custom Buttons */
+.btn-ft-primary {
+  background-color: var(--ft-primary);
+  border-color: var(--ft-primary);
+  color: #ffffff;
+}
+
+.btn-ft-primary:hover,
+.btn-ft-primary:focus {
+  background-color: var(--ft-primary-hover);
+  border-color: var(--ft-primary-hover);
+  color: #ffffff;
+}
+
+.btn-outline-ft-primary {
+  color: var(--ft-primary);
+  border-color: var(--ft-primary);
+}
+
+.btn-outline-ft-primary:hover,
+.btn-outline-ft-primary:focus {
+  background-color: var(--ft-primary);
+  border-color: var(--ft-primary);
+  color: #ffffff;
+}
+
+/* Hero Section */
+.hero-section {
+  min-height: calc(100vh - 68px);
+  background: linear-gradient(135deg, var(--ft-dark) 0%, var(--ft-dark-secondary) 65%, #0c4a6e 100%);
+}
+
+.highlight-card {
+  background-color: rgba(15, 23, 42, 0.72);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Service Cards */
+.service-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0.75rem 1.5rem rgba(15, 23, 42, 0.12) !important;
+}
+
+.icon-box {
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(2, 132, 199, 0.12);
+  color: var(--ft-primary);
+}
